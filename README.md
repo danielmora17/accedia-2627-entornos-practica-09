@@ -1,4 +1,4 @@
-# Práctica 09 · principal
+# Práctica 09
 
 ## Qué es
 Repositorio de la práctica integradora de Git.
